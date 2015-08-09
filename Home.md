@@ -1,1 +1,1 @@
-Welcome to the pixcen wiki!
+Low level Windows pixel editor for C64

@@ -221,6 +221,7 @@ Includes [zlib](http://www.zlib.net/).
   * Moved source code from Google Code to GitHub.
   * Merged Miss Pixcen as example art from unstable branch.
   * Hires viewer fix (requested by Shine).
+  * Added support shortcuts to Lemon64 and CSDB forums.
 
 r57
   * Fixed for issue 29, format identification issue for non standard Koala.

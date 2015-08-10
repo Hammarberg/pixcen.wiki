@@ -214,46 +214,33 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 
 Includes [zlib](http://www.zlib.net/).
 
-Valuable feedback and/or early adopters:
-  * [Creeper](http://csdb.dk/scener/?id=413)
-  * [Magnar](http://csdb.dk/scener/?id=16913)
-  * [Lavazza](http://csdb.dk/scener/?id=24462)
-  * [Death](http://csdb.dk/scener/?id=2846)
-  * [Grasstust](http://csdb.dk/scener/?id=17087)
-  * [Shine](http://csdb.dk/scener/?id=24193)
-  * [Fat Frost](http://csdb.dk/scener/?id=16488)
-  * [Oswald](http://csdb.dk/scener/?id=8139)
-  * [Bamse](http://csdb.dk/scener/?id=22648)
-
-..and others..
-
 # Changelog #
-[r57](https://code.google.com/p/pixcen/source/detail?r=57)
-  * Fixed for [issue 29](https://code.google.com/p/pixcen/issues/detail?id=29), format identification issue for non standard Koala.
-  * Fix for [Issue 28](https://code.google.com/p/pixcen/issues/detail?id=28), wrong mask with multi-color sprites.
+r57
+  * Fixed for issue 29, format identification issue for non standard Koala.
+  * Fix for Issue 28, wrong mask with multi-color sprites.
 
-[r54](https://code.google.com/p/pixcen/source/detail?r=54)
+r54
   * Fixed for color overflow issues with paste.
-  * Turn pixel grid or cell grid on and off individually ([issue 19](https://code.google.com/p/pixcen/issues/detail?id=19)).
+  * Turn pixel grid or cell grid on and off individually (issue 19).
   * Re-worked grid drawing (optimized) and prepared for shapes.
 
-[r49](https://code.google.com/p/pixcen/source/detail?r=49)
-  * Fixed severe bug ([Issue 21](https://code.google.com/p/pixcen/issues/detail?id=21)) in save where files ended up with 0 size.
+r49
+  * Fixed severe bug (Issue 21) in save where files ended up with 0 size.
   * Fixed refresh bug after using fill with secondary color.
 
-[r44](https://code.google.com/p/pixcen/source/detail?r=44)
+r44
   * Saving auto-select cell and snap selection as meta data in GPX format.
   * File name in title. Reworked the default save target and dirty flags.
   * Left click and/or holding left mouse button in preview window while moving will reposition/move the main view.
 
-[r39](https://code.google.com/p/pixcen/source/detail?r=39)
+r39
   * Delete undo history added under tool menu.
   * Color comparison is now using a more perceptual algorithm.
   * Seven new palettes are added and available under mode. Palette setting is saved with GPX.
   * Known palettes are searched for the best match when importing RGB images.
   * Flood fill is available under tool menu.
 
-[r27](https://code.google.com/p/pixcen/source/detail?r=27)
+r27
   * Upped version to 0.6.0.x to compensate for the lower revision number of the new repository.
   * New version script/tool for Google code.
   * Help section and download source code pointed to Google pages.

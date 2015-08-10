@@ -212,9 +212,16 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 
 [Byte Boozer](http://csdb.dk/release/?id=109317) by [HCL](http://csdb.dk/scener/?id=8075)
 
+Miss Pixcen by [N3XU5](http://csdb.dk/scener/?id=26681)
+
 Includes [zlib](http://www.zlib.net/).
 
 # Changelog #
+0.6.1.2
+  * Moved source code from Google Gode to GitHub.
+  * Merged Miss Pixcen from unstable branch.
+  * Hires viewer fix (requested by Shine).
+
 r57
   * Fixed for issue 29, format identification issue for non standard Koala.
   * Fix for Issue 28, wrong mask with multi-color sprites.

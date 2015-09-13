@@ -217,6 +217,13 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 Includes [zlib](http://www.zlib.net/).
 
 # Changelog #
+0.6.1.11
+  * Changed default compiler to Visual Studio 2015 Community Edition.
+  * Replaced zLib with miniz.
+  * Fix for Advanced Art Studio save.
+  * Removed the useless toolbar.
+  * Fix for a color corruption that could happen when flipping or rotating selected areas.
+
 0.6.1.2
   * Moved source code from Google Code to GitHub.
   * Merged Miss Pixcen as example art from unstable branch.

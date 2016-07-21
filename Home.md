@@ -217,6 +217,19 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 Includes [zlib](http://www.zlib.net/).
 
 # Changelog #
+0.7.0.9
+  * Support for 1x2, 2x1 and 2x2-fonts in Character Mode (under view).
+  * Cell- and pixel grid-lines color picker (under view).
+  * Bug fix loading unrestricted.
+  * Crash fix for flipping selection in unrestricted mode.
+  * Bug fix saving selection with unrestricted.
+  * Bug fix importing to sprites.
+  * Much faster rendering.
+  * Bug fix switching mode to char.
+  * Prevent tool windows from closing when pressing ESC.
+  * Much faster loading/import.
+  * Faster flip/shift/rotate.
+
 0.6.1.11
   * Changed default compiler to Visual Studio 2015 Community Edition.
   * Replaced zLib with miniz.

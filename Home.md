@@ -217,6 +217,9 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 Includes [zlib](http://www.zlib.net/).
 
 # Changelog #
+0.7.0.10
+  * Updated help menu with Facebook link instead of CSDB link.
+
 0.7.0.9
   * Support for 1x2, 2x1 and 2x2-fonts in Character Mode (under view).
   * Cell- and pixel grid-lines color picker (under view).

@@ -217,6 +217,10 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 Includes [zlib](http://www.zlib.net/).
 
 # Changelog #
+0.7.0.14
+  * Masked paste was broken, now restored.
+  * Loading unrestricted images with an uneven number of lines caused black lines, fix.
+
 0.7.0.10
   * Updated help menu with Facebook link instead of CSDB link.
 

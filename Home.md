@@ -206,7 +206,8 @@ For sprite mode the color ram represents the individual sprite color set at $D02
 These formats are currently export only and available for char mode if the unique character count is no more than 256. The indexed map is a set of all unique characters represented in the bitmap while the index screen contains the index pointers to these unique chars. The map will be saved in chunks of 8 bytes in the order they appear in the original map with the possible exception if index $20 (offset $100) that will hold the first empty character discovered. The index screen will be saved from left to right, top to bottom. When exporting the indexed map and index screen it's important not to make any alterations to the image between the two exports as the generated data could become out of sync.
 
 # Credits #
-Programmed by John Hammarberg ([CRT/Censor Design](http://csdb.dk/scener/?id=7007))
+Programmed by John Hammarberg ([CRT](http://csdb.dk/scener/?id=7007))
+Additional code by Oziphantom(http://csdb.dk/scener/?id=26854)
 
 Icon by [cg](http://csdb.dk/scener/?id=25364)
 
@@ -214,9 +215,14 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 
 [Miss Pixcen](http://csdb.dk/release/?id=132956) by [N3XU5](http://csdb.dk/scener/?id=26681)
 
-Includes [zlib](http://www.zlib.net/).
-
 # Changelog #
+0.7.0.24
+  * Bitmap re-mask feature by Oziphantom! To be documented how to use.
+  * Magic Formel file format added.
+  * Colodore base palette added.
+  * PALette added (by PAL/Offence).
+  * Zoomatic file format support added.
+
 0.7.0.14
   * Masked paste was broken, now restored.
   * Loading unrestricted images with an uneven number of lines caused black lines, fix.

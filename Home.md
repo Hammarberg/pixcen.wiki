@@ -207,7 +207,8 @@ These formats are currently export only and available for char mode if the uniqu
 
 # Credits #
 Programmed by John Hammarberg ([CRT](http://csdb.dk/scener/?id=7007))
-Additional code by Oziphantom(http://csdb.dk/scener/?id=26854)
+
+Additional code by [Oziphantom](http://csdb.dk/scener/?id=26854)
 
 Icon by [cg](http://csdb.dk/scener/?id=25364)
 

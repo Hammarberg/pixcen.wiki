@@ -217,7 +217,7 @@ Icon by [cg](http://csdb.dk/scener/?id=25364)
 [Miss Pixcen](http://csdb.dk/release/?id=132956) by [N3XU5](http://csdb.dk/scener/?id=26681)
 
 # Changelog #
-0.7.0.24
+0.7.0.26
   * Bitmap re-mask feature by Oziphantom! To be documented how to use.
   * Magic Formel file format added.
   * Colodore base palette added.
